@@ -27,6 +27,7 @@ import postgreLogo from './assets/tech_logo/postgre.png';
 // Experience Section Logo's
 import Edunet from './assets/company_logo/edunet.jpg';
 import Celeble from './assets/company_logo/celebal.jpg';
+import codesoft from './assets/company_logo/codesoft.png';
 
 
 // Education Section Logo's
@@ -90,11 +91,31 @@ export const SkillsInfo = [
 ];
 
   export const experiences = [
-    {
+       {
       id: 0,
+      img: Celeble,
+      certificateLink: "https://drive.google.com/file/d/11SP_gbZCZnntWto_EBI3kUCeKrJ_HqDP/view?usp=drivesdk",
+      role: "Node JS Developer",
+      company: "Celeble",
+      date: "May 2025 - July 2025",
+      desc: "Currently working as a Node.js Developer, focusing on backend development and API integration. Collaborating with the team to design and implement scalable server-side applications, ensuring high performance and responsiveness to requests from the frontend.",
+      skills: [
+        "Node JS",
+        "Express JS",
+        "MongoDB",
+        "PostgreSQL",
+        "JavaScript",
+        "HTML",
+        "CSS",
+      ],
+      
+    },
+    {
+      id: 1,
       img: Edunet,
+      certificateLink:"https://drive.google.com/file/d/13JIAkv4TG1oMzyPGR1tCoL4tMTk5OxPA/view?usp=drivesdk",
       role: "MERNstack Developer",
-      company: "Webverse Digital",
+      company: "Edunet Foundation",
       date: "Dec 2024 - Jan 2025",
       desc: "Developed dynamic and scalable web applications using the MERN stack, handling both frontend and backend development. Collaborated with cross-functional teams to build responsive UI, implement RESTful APIs, and optimize application performance in an agile environment.",
       skills: [
@@ -109,10 +130,12 @@ export const SkillsInfo = [
       ],
     },
     {
-      id: 1,
+      id: 2,
       // img: agcLogo,
       role: "Fullstack Web Developer",
-      company: "CodSoft",
+      img: codesoft,
+      certificateLink:"https://drive.google.com/file/d/1E3zd8H_O1_irmMV_20YLq0UKw8Ib3gLO/view?usp=drivesdk",
+      company: "codesoft",
       date: "July 2023 - March 2024",
       desc: "Contributed to innovative projects as a Fullstack Engineer, leading both frontend and backend development using technologies such as HTML, CSS, JavaScript, PHP, SQL, Bootstrap, and ReactJS. Worked closely with the team to deliver responsive, high-performance web applications and improve user experience through seamless integration of various technologies.",
       skills: [
@@ -124,24 +147,7 @@ export const SkillsInfo = [
         "SQL",
       ],
     },
-    {
-      id: 2,
-      img: Celeble,
-      role: "Node JS Developer",
-      company: "Celeble",
-      date: "May 2025 present",
-      desc: "Currently working as a Node.js Developer, focusing on backend development and API integration. Collaborating with the team to design and implement scalable server-side applications, ensuring high performance and responsiveness to requests from the frontend.",
-      skills: [
-        "Node JS",
-        "Express JS",
-        "MongoDB",
-        "PostgreSQL",
-        "JavaScript",
-        "HTML",
-        "CSS",
-      ],
-      
-    },
+ 
   ];
   
   export const education = [

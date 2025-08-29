@@ -54,21 +54,38 @@ const Experience = () => {
                     alt={experience.company}
                     className="w-full h-full object-cover"
                   />
+                  
                 </div>
 
                 {/* Role, Company Name, and Date */}
-                <div className="flex flex-col justify-between">
-                  <div>
-                    <h3 className="text-xl sm:text-2xl font-semibold text-white">
-                      {experience.role}
-                    </h3>
-                    <h4 className="text-md sm:text-sm text-gray-300">
-                      {experience.company}
-                    </h4>
+               
+                  <div className="flex flex-col justify-between">
+                    <div>
+                      <h3 className="text-xl sm:text-2xl font-semibold text-white">
+                        {experience.role}
+                      </h3>
+
+                      {/* Company + Button side by side */}
+                      <div className="flex items-center mt-1">
+                        <h4 className="text-md sm:text-sm text-gray-300">
+                          {experience.company}
+                        </h4>
+
+                        <a
+                          href={experience.certificateLink} // yaha apna certificate link add karo
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="ml-4 px-3 py-1 bg-blue-600 text-white text-xs rounded-lg hover:bg-blue-700 transition cursor-pointer"
+                        >
+                          View Certificate
+                        </a>
+                      </div>
+                    </div>
+
+                    {/* Date at the bottom */}
+                    <p className="text-sm text-gray-500 mt-2">{experience.date}</p>
                   </div>
-                  {/* Date at the bottom */}
-                  <p className="text-sm text-gray-500 mt-2">{experience.date}</p>
-                </div>
+
               </div>
 
               <p className="mt-4 text-gray-400">{experience.desc}</p>
