@@ -38,6 +38,7 @@ import School from './assets/education_logo/school logo.png';
 import wonderlust from './assets/work_logo/wonderlust.png';
 import movierecLogo from './assets/work_logo/movie_rec.png';
 import LMS from './assets/work_logo/LMS.png';
+import amazon_clone from './assets/work_logo/amazon-clon.png';
 
 
 
@@ -186,7 +187,7 @@ export const SkillsInfo = [
     },
 
     {
-      id: 2,
+      id: 1,
       title: "Movie Recommendation App",
       description:
         "A React-based web application that provides movie recommendations based on different criteria, such as genres, user preferences, and popular trends. The intuitive design and smooth experience make it a go-to app for movie enthusiasts.",
@@ -194,6 +195,16 @@ export const SkillsInfo = [
       tags: ["React JS", "API", "HTML", "CSS", "JavaScript"],
       github: "",
       webapp: "https://movie-recommendation-app-jet.vercel.app/",
+    },
+    {
+      id: 2,
+      title: "Amazon Clone",
+      description:
+        "A full-stack e-commerce web application that replicates key features of Amazon, including product listings, user authentication, shopping cart functionality, and order processing. Built using the HTML ,CSS Seamless shopping experience.",
+      image: amazon_clone,
+      tags: [ "HTML", "CSS", "JavaScript"],
+      github: "",
+      webapp: "https://amazon-cloneamit.vercel.app/",
     },
    
 
